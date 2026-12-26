@@ -1,0 +1,26 @@
+{
+  "scene": "skills/stickman-talking-host-style/examples/demo/demo.html",
+  "passed": true,
+  "aspects": {
+    "16:9": {
+      "passed": true,
+      "duration": 41.0,
+      "samples": [
+        2.05,
+        6.15,
+        10.25,
+        14.35,
+        18.45,
+        22.55,
+        26.65,
+        30.75,
+        34.85,
+        38.95
+      ],
+      "text_boxes_checked": 25,
+      "min_pixel_std": 35.18,
+      "max_motion": 13.846,
+      "issues": []
+    }
+  }
+}

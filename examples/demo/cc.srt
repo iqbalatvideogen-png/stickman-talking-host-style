@@ -1,0 +1,51 @@
+1
+00:00:00,200 --> 00:00:02,600
+Your savings grow 8% a year.
+
+2
+00:00:02,600 --> 00:00:05,000
+When will they double?
+
+3
+00:00:05,200 --> 00:00:08,600
+Here's the shortcut: the Rule of 72.
+
+4
+00:00:08,600 --> 00:00:12,000
+Divide 72 by the yearly rate.
+
+5
+00:00:12,200 --> 00:00:15,600
+At 8%, 72 divided by 8 is 9.
+
+6
+00:00:15,600 --> 00:00:19,000
+So your money doubles
+in about 9 years...
+
+7
+00:00:19,000 --> 00:00:22,000
+...and doubles again by year 18.
+
+8
+00:00:22,200 --> 00:00:26,000
+At 4%, doubling takes about 18 years.
+
+9
+00:00:26,000 --> 00:00:29,800
+At 12%, about 6.
+
+10
+00:00:30,200 --> 00:00:33,600
+It's an estimate, most accurate
+for rates around 6 to 10%.
+
+11
+00:00:33,600 --> 00:00:36,600
+But it's close enough
+to do in your head.
+
+12
+00:00:36,800 --> 00:00:40,800
+Next time you see a rate,
+divide 72 by it.
